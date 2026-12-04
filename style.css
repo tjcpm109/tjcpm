@@ -740,6 +740,22 @@ body {
 }
 .btn-adjust-toggle:hover { background: var(--blue-light); color: #ffffff; }
 
+  .header-link-btn {
+    display: inline-flex;
+    align-items: center;
+    height: 36px;
+    padding: 0 14px;
+    background: #0f766e;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.88rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,.12);
+    white-space: nowrap;
+  }
+  .header-link-btn:hover { background: #115e59; }
+
 /* ── 嵌入式班別調整表單展開區 ── */
 .profile-adjust-area {
   display: none;
