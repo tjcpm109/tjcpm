@@ -55,14 +55,33 @@
         <img src="https://tjcpm109.github.io/tjcpm/logo.png" onerror="this.style.display='none';document.getElementById('logoTextHeader').style.display='inline-block'" />
         <span id="logoTextHeader" style="display:none;background:var(--blue-main);color:#fff;font-size:15px;font-weight:700;padding:7px 14px;border-radius:8px;letter-spacing:1px;">TJCPM</span>
       </div>
-      <div class="header-right">
+       <!-- <div class="header-right">
         <div class="notif-bell" id="notifBell" style="display:none !important">
           🔔<span class="notif-badge" id="notifCount" style="display:none !important">!</span>
         </div>
         <span class="header-user" id="headerUser"></span>
+        <a href="https://script.google.com/macros/s/AKfycby6U5YED0iyfr_ncd_qE90vWfV0ofrHw0J13-WaZmB2MC_SJSfRmXw0RNeGIUgDOa_6/exec" 
+         target="_blank" 
+         rel="noopener noreferrer"
+         style="display: inline-flex; align-items: center; height: 36px; padding: 0 14px; background: #0f766e; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600; font-size: 0.88rem; box-shadow: 0 1px 3px rgba(0,0,0,0.12);">
+        🏥 二代健保查詢系統 ↗
+       </a>
         <span class="header-clock" id="headerClock" style="display:none !important">--:--:--</span>
         <button class="logout-btn" onclick="doLogout()">登出</button>
-      </div>
+      </div> -->
+      <div class="header-right">
+  <div class="notif-bell" id="notifBell" hidden>
+    🔔<span class="notif-badge" id="notifCount" hidden>!</span>
+  </div>
+  <span class="header-user" id="headerUser"></span>
+  <a class="header-link-btn"
+     href="https://script.google.com/macros/s/AKfycby6U5YED0iyfr_ncd_qE90vWfV0ofrHw0J13-WaZmB2MC_SJSfRmXw0RNeGIUgDOa_6/exec"
+     target="_blank" rel="noopener noreferrer">
+    🏥 二代健保查詢系統 ↗
+  </a>
+  <span class="header-clock" id="headerClock" hidden>--:--:--</span>
+  <button class="logout-btn" onclick="doLogout()">登出</button>
+</div>
     </div>
 
     <!-- Navigation Bar -->
